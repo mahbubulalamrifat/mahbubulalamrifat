@@ -26,9 +26,9 @@ Open to meaningful engineering opportunities and selected client projects.
 
 ### Currently
 
-- **Senior Software Engineer** at Flipbizz Labs — React, NestJS, PostgreSQL, AWS, Vertex AI, MCP, NL2SQL
-- **Application Developer** at C.P. Bangladesh Co., Ltd. — Laravel, PHP, Vue.js, React, Nuxt
-- Building and shipping products featured on [mahbubulalamrifat.com/work](https://www.mahbubulalamrifat.com/work)
+- Building scalable apps with React, NestJS, PostgreSQL, AWS, and Vertex AI — including MCP and NL2SQL workflows
+- Shipping full-stack business systems with Laravel, PHP, Vue.js, React, and Nuxt
+- Independent products and case studies on [mahbubulalamrifat.com/work](https://www.mahbubulalamrifat.com/work)
 
 ---
 
