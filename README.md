@@ -29,6 +29,7 @@ Open to meaningful engineering opportunities and selected client projects.
 - Building scalable apps with React, NestJS, PostgreSQL, AWS, and Vertex AI — including MCP and NL2SQL workflows
 - Shipping full-stack business systems with Laravel, PHP, Vue.js, React, and Nuxt
 - Independent products and case studies on [mahbubulalamrifat.com/work](https://www.mahbubulalamrifat.com/work)
+- Contributing to open source: MCP PHP SDK, Pest, Lucide, TanStack Router, and TryPost
 
 ---
 
